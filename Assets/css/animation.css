@@ -1,0 +1,76 @@
+/*ANIMAÇÃO DE DESLIZAR*/
+.secao-espacada-perfil {
+    opacity: 0;
+    animation: deslizarEsquerda 1s ease-out forwards;
+}
+
+@keyframes deslizarEsquerda {
+        0% {
+            opacity: 0;
+            transform: translateX(-100px); 
+        }
+        100% {
+            opacity: 1;
+            transform: translateX(0); 
+        }
+}
+
+.animar-scroll {
+    opacity: 0;
+    transition: opacity 0.8s ease-out, transform 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+    will-change: transform, opacity; 
+}
+
+
+.deslizar-esquerda {
+    transform: translateX(80px);
+}
+
+
+.deslizar-direita {
+    transform: translateX(-80px);
+}
+
+
+.subir-suave {
+    transform: translateY(50px);
+}
+
+
+.animar-scroll.ativo {
+    opacity: 1;
+    transform: translate(0) !important; 
+}
+
+/*ANIMAÇÃO DE TEXTO DIGITANDO*/
+.efeito-digitar {
+  font-family: 'Share Tech Mono', monospace; 
+  white-space: nowrap;
+  overflow: hidden;
+  width: fit-content;
+  display: inline-block; 
+}
+
+
+.bloco {
+  display: block; 
+}
+
+p.efeito-digitar {
+  display: block;
+  white-space: normal; 
+  max-width: 600px;    
+  margin-top: 15px;
+  line-height: 1.6;
+}
+
+
+.cursor {
+  border-right: 3px solid #000;
+  animation: piscar-cursor 0.75s step-end infinite;
+}
+
+@keyframes piscar-cursor {
+  from, to { border-color: transparent; }
+  50% { border-color: #000; }
+}

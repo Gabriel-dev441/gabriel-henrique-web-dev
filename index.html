@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Gabriel Henrique | Desenvolvedor Web</title>
+    <meta name="keywords" content="web, portfólio, portfólio dev web, desenvolvedor frontend, javascript, php, python">
+    <meta name="description" content="Portfólio pessoal do desenvolvedor Gabriel Henrique. Criação de sites, sistemas e aplicações web modernas.">
+
+    <!-- Segurança (CSP Corrigida) -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; 
+    script-src 'self' https://cdnjs.cloudflare.com; 
+    style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com https://cdn.jsdelivr.net; 
+    font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com https://cdn.jsdelivr.net; 
+    img-src 'self' data: https://github.com https://raw.githubusercontent.com https://avatars.githubusercontent.com;
+    connect-src 'self';">
+
+    <!-- Open Graph (LinkedIn / WhatsApp / Redes Sociais) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.linkedin.com/in/gabriel-henrique-305a6a351/">
+    <meta property="og:title" content="Gabriel Henrique | Desenvolvedor Web">
+    <meta property="og:description" content="Portfólio profissional de Gabriel Henrique. Desenvolvimento de sites e sistemas modernos com JavaScript, PHP e Python.">
+    <meta property="og:image" content="https://seu-dominio.com/img/og-image.png">
+    <meta property="og:image:alt" content="Preview do portfólio do desenvolvedor Gabriel Henrique">
+    <meta property="og:locale" content="pt_BR">
+
+    <!-- Favicon e Fontes -->
+    <link rel="shortcut icon" href="./Assets/img/favicon-logo.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+    <!-- Ícones e Estilos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+    <link rel="stylesheet" href="./Assets/css/style.css">
+    <link rel="stylesheet" href="./Assets/css/animation.css">
+    <link rel="stylesheet" href="./Assets/css/particles.css">
+    <link rel="stylesheet" href="./Assets/css/responsivo.css">
+</head>
+<body>
+    <div id="tsparticles"></div>
+
+    <!-- TOPO DA PÁGINA -->
+    <header class="navbar">
+        <span class="portfolio-title">Portfólio</span>
+        
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu de navegação" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="links" id="menuNav">
+            <ul>
+                <li><a href="#perfil">Perfil</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contatos">Contatos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="container"> 
+        <section class="secao-espacada-perfil" id="perfil">
+            <div class="text-left">
+                <h1>
+                    <span id="linha1" class="efeito-digitar"></span>
+                    <span id="linha2" class="efeito-digitar bloco"></span>
+                </h1>
+                <p id="paragrafo" class="efeito-digitar"></p>
+            </div>
+
+            <div class="image-right">
+                <a href="https://github.com/Gabriel-dev441" target="_blank" rel="noopener noreferrer" aria-label="Acessar GitHub de Gabriel Henrique">
+                    <img src="./Assets/img/foto-gabriel.png" alt="Foto de perfil de Gabriel Henrique" class="foto-desenvolvedor">
+                </a>
+            </div>
+        </section>
+
+        <hr class="linha-divisoria-verde">
+
+        <section class="secao-espacada-sobre animar-scroll subir-suave" id="sobre">
+            <h2>Sobre Mim</h2>
+            <p>Desenvolvedor Web focado no desenvolvimento de sites e sistemas interativos utilizando HTML, CSS, JavaScript, Python e PHP. Apaixonado por criar aplicações modernas e em busca da minha primeira oportunidade no mercado de tecnologia.</p>
+            <p>Crio sites e landing pages otimizadas para resolver problemas reais, melhorar a presença digital e gerar resultados para clientes e empresas.</p>
+
+            <div class="botoes">
+                <a href="#projetos" class="btn">Ver Projetos</a>
+                <a href="#contatos" class="btn btn-primary">Entre em Contato</a>
+            </div>
+        </section>
+
+        <hr class="linha-divisoria-verde">
+
+        <!-- HABILIDADES -->
+        <section class="cards animar-scroll subir-suave" id="habilidades">
+            <div class="cards-tech">
+                <h2>Habilidades</h2>
+                
+                <div class="cards-grid">
+                    <div class="tech-item">
+                        <span class="tech-titulo">HTML5</span>
+                        <i class="devicon-html5-plain" style="font-size: 2.5rem;" aria-hidden="true"></i>
+                    </div>
+
+                    <div class="tech-item">
+                        <span class="tech-titulo">CSS3</span>
+                        <i class="devicon-css3-plain" style="font-size: 2.5rem;" aria-hidden="true"></i>
+                    </div>
+
+                    <div class="tech-item">
+                        <span class="tech-titulo">JavaScript</span>
+                        <i class="devicon-javascript-plain" style="font-size: 2.5rem;" aria-hidden="true"></i>
+                    </div>
+
+                    <div class="tech-item">
+                        <span class="tech-titulo">PHP</span>
+                        <i class="devicon-php-plain" style="font-size: 2.5rem;" aria-hidden="true"></i>
+                    </div>
+
+                    <div class="tech-item">
+                        <span class="tech-titulo">Python</span>
+                        <i class="devicon-python-plain" style="font-size: 2.5rem;" aria-hidden="true"></i>
+                    </div>
+
+                    <div class="tech-item">
+                        <span class="tech-titulo">Java</span>
+                        <i class="devicon-java-plain" style="font-size: 2.5rem;" aria-hidden="true"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="linha-divisoria-verde">
+
+        <!-- PROJETOS -->
+        <section class="projects" id="projetos">
+            <h2>Projetos em Destaque</h2>
+
+            <!-- Aurora Café -->
+            <article class="projeto animar-scroll deslizar-esquerda">
+                <img class="print" src="./Assets/img/print-aurora-cafe.png" alt="Demonstração da landing page do projeto Aurora Café">
+                
+                <div class="projeto-conteudo">
+                    <h3>Cafeteria Aurora Café</h3>
+                    <p>Landing page desenvolvida para a cafeteria Aurora Café, com foco em divulgar o estabelecimento para clientes que buscam um ambiente acolhedor para *home office* ou reuniões casuais.</p>
+                    
+                    <div class="tech-list">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <div class="btn-links">
+                        <a class="btn-project" href="https://aurora-cafe-landing-page.vercel.app/" rel="noopener noreferrer" target="_blank" aria-label="Ver demonstração do projeto Aurora Café">Ver Projeto</a>
+                        <a class="btn-code" href="https://github.com/Gabriel-dev441/Aurora-Cafe-Landing-Page" rel="noopener noreferrer" target="_blank" aria-label="Ver código do projeto Aurora Café no GitHub">Ver Código</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Primeira Venda no Digital -->
+            <article class="projeto animar-scroll deslizar-direita">
+                <img class="print" src="./Assets/img/print-primeira-venda-digital.png" alt="Demonstração da página de vendas para curso de marketing digital">
+                
+                <div class="projeto-conteudo">
+                    <h3>Como Fazer Sua Primeira Venda no Digital</h3>
+                    <p>Modelo MVP de uma página de alta conversão para o nicho de Marketing Digital. Conta com contador regressivo (gatilho de urgência) e notificações dinâmicas de vendas em tempo real.</p>
+                    
+                    <div class="tech-list">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <div class="btn-links">
+                        <a class="btn-project" href="https://dev-gabriel441.netlify.app/" rel="noopener noreferrer" target="_blank" aria-label="Ver demonstração do projeto Primeira Venda no Digital">Ver Projeto</a>
+                        <a class="btn-code" href="https://github.com/Gabriel-dev441/primeira-venda-digital" rel="noopener noreferrer" target="_blank" aria-label="Ver código do projeto Primeira Venda no Digital no GitHub">Ver Código</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Tabela de Cores Resistores -->
+            <article class="projeto animar-scroll deslizar-esquerda">
+                <img class="print" src="./Assets/img/tabela-cores-resistores.png" alt="Demonstração da aplicação Tabela de Cores de Resistores">
+                
+                <div class="projeto-conteudo">
+                    <h3>Tabela de Cores e Resistores</h3>
+                    <p>Aplicação web utilitária que permite selecionar a sequência de cores de um resistor para calcular automaticamente sua resistência e tolerância em Ohms.</p>
+                    
+                    <div class="tech-list">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <div class="btn-links">
+                        <a class="btn-project" href="https://tabela-cores-resistores.vercel.app/" rel="noopener noreferrer" target="_blank" aria-label="Ver demonstração do projeto Tabela de Cores Resistores">Ver Projeto</a>
+                        <a class="btn-code" href="https://github.com/Gabriel-dev441/tabela-cores-resistores" rel="noopener noreferrer" target="_blank" aria-label="Ver código do projeto Tabela de Cores Resistores no GitHub">Ver Código</a>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <hr class="linha-divisoria-verde">
+
+        <!-- CONTATOS -->
+        <section class="contatos-container animar-scroll subir-suave" id="contatos">
+            <h2>Contatos</h2>
+            
+            <div class="contatos-grid">
+                <address class="contato-links">
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=devgabrielgithub10@gmail.com" target="_blank" rel="noopener noreferrer" class="contato-item" aria-label="Enviar um e-mail para Gabriel Henrique">
+                        <div class="icone-wrapper">
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                        </div>
+                        <h3>E-mail</h3>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/gabriel-henrique-305a6a351/" target="_blank" rel="noopener noreferrer" class="contato-item" aria-label="Acessar perfil do LinkedIn de Gabriel Henrique">
+                        <div class="icone-wrapper">
+                            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                        </div>
+                        <h3>LinkedIn</h3>
+                    </a>
+
+                    <a href="https://github.com/Gabriel-dev441" target="_blank" rel="noopener noreferrer" class="contato-item" aria-label="Acessar perfil do GitHub de Gabriel Henrique">
+                        <div class="icone-wrapper">
+                            <i class="fab fa-github" aria-hidden="true"></i>
+                        </div>
+                        <h3>GitHub</h3>
+                    </a>
+                </address>
+            </div>
+        </section>
+    </main>
+
+    <!-- SCRIPTS (Todos com defer para melhor performance) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tsparticles/2.12.0/tsparticles.bundle.min.js" defer></script>
+    <script src="./Assets/js/script.js" defer></script>
+    <script src="./Assets/js/particles.js" defer></script>
+    <script src="./Assets/js/menu.js" defer></script>
+</body>
+</html>
