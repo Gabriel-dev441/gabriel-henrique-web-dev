@@ -24,7 +24,7 @@ const elem1 = document.getElementById("linha1");
   
   const texto1 = "Olá, eu sou o ";
   const texto2 = "Gabriel Henrique";
-  const texto3 = "Técnico em Desenvolvimento de Sistemas focado em Front-end. Criando projetos modernos com HTML, CSS e JavaScript e pronto para o mercado de trabalho.";
+  const texto3 = "Desenvolvedor web focado em Front-end. Criando projetos modernos com HTML5, CSS3 e JavaScript e pronto para o mercado de trabalho.";
   
   let i = 0;
   let j = 0;
